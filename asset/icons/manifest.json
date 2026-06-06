@@ -1,0 +1,339 @@
+{
+  "generatedFrom": "src/main.jsx",
+  "note": "Lucide icons are exported from lucide-react as standalone SVG assets. Custom icons are hand-authored inline SVGs extracted from the React components.",
+  "directories": {
+    "lucide": "asset/icons/lucide",
+    "custom": "asset/icons/custom",
+    "quickActions": "asset/icons/quick-actions",
+    "image": "asset/icons/image",
+    "fileActions": "asset/icons/file-actions",
+    "privacy": "asset/icons/privacy",
+    "transfer": "asset/icons/transfer"
+  },
+  "lucide": [
+    {
+      "name": "ArrowDownToLine",
+      "file": "asset/icons/lucide/arrow-down-to-line.svg",
+      "usage": "Quick action: add download"
+    },
+    {
+      "name": "Battery",
+      "file": "asset/icons/lucide/battery.svg",
+      "usage": "Status bar battery indicator"
+    },
+    {
+      "name": "Bell",
+      "file": "asset/icons/lucide/bell.svg",
+      "usage": "Home notification button"
+    },
+    {
+      "name": "ChevronRight",
+      "file": "asset/icons/lucide/chevron-right.svg",
+      "usage": "Disclosure and list navigation"
+    },
+    {
+      "name": "Circle",
+      "file": "asset/icons/lucide/circle.svg",
+      "usage": "File row selection control"
+    },
+    {
+      "name": "Cloud",
+      "file": "asset/icons/lucide/cloud.svg",
+      "usage": "Sync task and profile cloud service"
+    },
+    {
+      "name": "DatabaseBackup",
+      "file": "asset/icons/lucide/database-backup.svg",
+      "usage": "Legacy backup source icon retained for reference"
+    },
+    {
+      "name": "Download",
+      "file": "asset/icons/lucide/download.svg",
+      "usage": "Download task icon"
+    },
+    {
+      "name": "EyeOff",
+      "file": "asset/icons/lucide/eye-off.svg",
+      "usage": "Privacy masking / hidden content"
+    },
+    {
+      "name": "Eye",
+      "file": "asset/icons/lucide/eye.svg",
+      "usage": "Privacy visible / show content"
+    },
+    {
+      "name": "FileText",
+      "file": "asset/icons/lucide/file-text.svg",
+      "usage": "Recent PDF thumbnail fallback"
+    },
+    {
+      "name": "Images",
+      "file": "asset/icons/lucide/images.svg",
+      "usage": "Recent album thumbnail fallback"
+    },
+    {
+      "name": "Lock",
+      "file": "asset/icons/lucide/lock.svg",
+      "usage": "Locked file status"
+    },
+    {
+      "name": "MoreHorizontal",
+      "file": "asset/icons/lucide/more-horizontal.svg",
+      "usage": "Overflow actions"
+    },
+    {
+      "name": "Moon",
+      "file": "asset/icons/lucide/moon.svg",
+      "usage": "Home greeting marker"
+    },
+    {
+      "name": "Pause",
+      "file": "asset/icons/lucide/pause.svg",
+      "usage": "Pause task button"
+    },
+    {
+      "name": "Play",
+      "file": "asset/icons/lucide/play.svg",
+      "usage": "Video playback affordance"
+    },
+    {
+      "name": "Plus",
+      "file": "asset/icons/lucide/plus.svg",
+      "usage": "Floating add button"
+    },
+    {
+      "name": "RefreshCw",
+      "file": "asset/icons/lucide/refresh-cw.svg",
+      "usage": "Sync/task status"
+    },
+    {
+      "name": "Search",
+      "file": "asset/icons/lucide/search.svg",
+      "usage": "Search controls"
+    },
+    {
+      "name": "Settings2",
+      "file": "asset/icons/lucide/settings-2.svg",
+      "usage": "Profile preferences row"
+    },
+    {
+      "name": "Share2",
+      "file": "asset/icons/lucide/share-2.svg",
+      "usage": "Quick action: create share"
+    },
+    {
+      "name": "ShieldCheck",
+      "file": "asset/icons/lucide/shield-check.svg",
+      "usage": "Device safe status"
+    },
+    {
+      "name": "Signal",
+      "file": "asset/icons/lucide/signal.svg",
+      "usage": "Status bar cellular indicator"
+    },
+    {
+      "name": "Upload",
+      "file": "asset/icons/lucide/upload.svg",
+      "usage": "Quick action: upload file"
+    },
+    {
+      "name": "Users",
+      "file": "asset/icons/lucide/users.svg",
+      "usage": "Shared file status"
+    },
+    {
+      "name": "Wifi",
+      "file": "asset/icons/lucide/wifi.svg",
+      "usage": "Status bar wifi and online status"
+    },
+    {
+      "name": "ListFilter",
+      "file": "asset/icons/lucide/list-filter.svg",
+      "usage": "File page filter button"
+    },
+    {
+      "name": "ChevronDown",
+      "file": "asset/icons/lucide/chevron-down.svg",
+      "usage": "File page sort/type dropdown buttons"
+    },
+    {
+      "name": "Menu",
+      "file": "asset/icons/lucide/menu.svg",
+      "usage": "File page list view button"
+    }
+  ],
+  "custom": [
+    {
+      "name": "folder",
+      "file": "asset/icons/custom/folder.svg",
+      "usage": "File list folder icon"
+    },
+    {
+      "name": "pdf-file",
+      "file": "asset/icons/custom/pdf-file.svg",
+      "usage": "File list PDF icon"
+    },
+    {
+      "name": "home-tab-active",
+      "file": "asset/icons/custom/home-tab-active.svg",
+      "usage": "Bottom navigation home icon, active state"
+    },
+    {
+      "name": "home-tab-inactive",
+      "file": "asset/icons/custom/home-tab-inactive.svg",
+      "usage": "Bottom navigation home icon, inactive state"
+    },
+    {
+      "name": "file-tab",
+      "file": "asset/icons/custom/file-tab.svg",
+      "usage": "Bottom navigation files icon"
+    },
+    {
+      "name": "file-tab-active",
+      "file": "asset/icons/custom/file-tab-active.svg",
+      "usage": "Bottom navigation files icon, active state"
+    },
+    {
+      "name": "file-tab-inactive",
+      "file": "asset/icons/custom/file-tab-inactive.svg",
+      "usage": "Bottom navigation files icon, inactive state"
+    },
+    {
+      "name": "video-tab",
+      "file": "asset/icons/custom/video-tab.svg",
+      "usage": "Bottom navigation video icon"
+    },
+    {
+      "name": "video-tab-active",
+      "file": "asset/icons/custom/video-tab-active.svg",
+      "usage": "Bottom navigation video icon, active state"
+    },
+    {
+      "name": "video-tab-inactive",
+      "file": "asset/icons/custom/video-tab-inactive.svg",
+      "usage": "Bottom navigation video icon, inactive state"
+    },
+    {
+      "name": "photo-tab",
+      "file": "asset/icons/custom/photo-tab.svg",
+      "usage": "Bottom navigation photos icon"
+    },
+    {
+      "name": "photo-tab-active",
+      "file": "asset/icons/custom/photo-tab-active.svg",
+      "usage": "Bottom navigation photos icon, active state"
+    },
+    {
+      "name": "photo-tab-inactive",
+      "file": "asset/icons/custom/photo-tab-inactive.svg",
+      "usage": "Bottom navigation photos icon, inactive state"
+    },
+    {
+      "name": "profile-tab",
+      "file": "asset/icons/custom/profile-tab.svg",
+      "usage": "Bottom navigation profile icon"
+    },
+    {
+      "name": "profile-tab-active",
+      "file": "asset/icons/custom/profile-tab-active.svg",
+      "usage": "Bottom navigation profile icon, active state"
+    },
+    {
+      "name": "profile-tab-inactive",
+      "file": "asset/icons/custom/profile-tab-inactive.svg",
+      "usage": "Bottom navigation profile icon, inactive state"
+    },
+    {
+      "name": "task-wave-line",
+      "file": "asset/icons/custom/task-wave-line.svg",
+      "usage": "Background task liquid progress wave graphic"
+    }
+  ],
+  "quickActions": [
+    {
+      "name": "upload-file",
+      "label": "上传文件",
+      "file": "asset/icons/quick-actions/upload-file.svg",
+      "source": "asset/icons/lucide/upload.svg"
+    },
+    {
+      "name": "add-download",
+      "label": "添加下载",
+      "file": "asset/icons/quick-actions/add-download.svg",
+      "source": "asset/icons/lucide/arrow-down-to-line.svg"
+    },
+    {
+      "name": "create-share",
+      "label": "创建共享",
+      "file": "asset/icons/quick-actions/create-share.svg",
+      "source": "asset/icons/lucide/share-2.svg"
+    },
+    {
+      "name": "enable-backup",
+      "label": "开启备份",
+      "file": "asset/icons/quick-actions/enable-backup.svg",
+      "source": "hand-authored simplified backup icon"
+    }
+  ],
+  "image": [
+    {
+      "name": "iphone-photos",
+      "file": "asset/icons/image/iphone-photos.webp",
+      "usage": "iPhone Photos app-style image icon used for photo backup and albums"
+    }
+  ],
+  "fileActions": [
+    {
+      "name": "file-filter",
+      "label": "筛选文件",
+      "file": "asset/icons/file-actions/file-filter.svg",
+      "source": "asset/icons/lucide/list-filter.svg"
+    },
+    {
+      "name": "file-filter-funnel",
+      "label": "漏斗筛选",
+      "file": "asset/icons/file-actions/file-filter-funnel.svg",
+      "source": "custom"
+    },
+    {
+      "name": "sort-dropdown",
+      "label": "排序下拉",
+      "file": "asset/icons/file-actions/sort-dropdown.svg",
+      "source": "asset/icons/lucide/chevron-down.svg"
+    },
+    {
+      "name": "list-view",
+      "label": "列表视图",
+      "file": "asset/icons/file-actions/list-view.svg",
+      "source": "asset/icons/lucide/menu.svg"
+    },
+    {
+      "name": "grid-view",
+      "label": "网格视图",
+      "file": "asset/icons/file-actions/grid-view.svg",
+      "source": "custom"
+    }
+  ],
+  "privacy": [
+    {
+      "name": "privacy-eye",
+      "label": "隐私可见",
+      "file": "asset/icons/privacy/privacy-eye.svg",
+      "source": "asset/icons/lucide/eye.svg"
+    },
+    {
+      "name": "privacy-mask",
+      "label": "隐私遮盖",
+      "file": "asset/icons/privacy/privacy-mask.svg",
+      "source": "asset/icons/lucide/eye-off.svg"
+    }
+  ],
+  "transfer": [
+    {
+      "name": "transfer",
+      "label": "传输",
+      "file": "asset/icons/transfer/transfer.svg",
+      "source": "custom"
+    }
+  ]
+}

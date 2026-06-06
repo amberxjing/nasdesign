@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build output (由 GitHub Actions 自动构建)
+dist/
+
+# 本地草稿 / 临时产物
+不用看/
+output/
+.playwright-cli/
+
+# 系统文件
+.DS_Store
+*.log
+npm-debug.log*
