@@ -1,6 +1,9 @@
 # dependencies
 node_modules/
 
+# 字体文件（不上传到仓库）
+fonts/
+
 # build output (由 GitHub Actions 自动构建)
 dist/
 

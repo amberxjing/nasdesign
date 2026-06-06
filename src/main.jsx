@@ -45,6 +45,7 @@ import downloadActionIcon from '../asset/icons/替换/首页 下载icon.svg';
 import transferStatusIcon from '../asset/icons/替换/首页右上角 传输.svg';
 import filterReplaceIcon from '../asset/icons/替换/影视和文件的筛选.svg';
 import deviceBackIcon from '../asset/icons/替换/设备返回.svg';
+import storageUsageImage from '../asset/icons/替换/35.svg';
 
 function BackupIcon({ size = 24, strokeWidth = 2, className = '', ...props }) {
   return (
@@ -219,7 +220,7 @@ function HomePage({ onNavigate }) {
         <section className="storage-card" aria-label="存储空间">
           <h2>已用空间</h2>
           <div className="storage-number">
-            <strong>35</strong>
+            <img className="storage-number-img" src={storageUsageImage} alt="35" />
             <span>%</span>
           </div>
           <p>4.2TB / 12TB</p>
