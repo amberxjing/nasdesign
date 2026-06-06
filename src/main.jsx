@@ -133,7 +133,6 @@ function App() {
   return (
     <div className="stage">
       <div className={`phone phone-${activePage} ${activePage === 'profile' ? 'phone-device' : ''}`}>
-        <StatusBar />
         <main className="page-shell">
           {activePage === 'home' && <HomePage onNavigate={navigate} onOpen={setOverlay} />}
           {activePage === 'files' && <FilesPage initialTab={fileInitialTab} onNavigate={navigate} />}

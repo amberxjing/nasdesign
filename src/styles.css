@@ -105,7 +105,7 @@ input:focus-visible {
 
 .page-shell {
   position: absolute;
-  inset: 44px 0 0;
+  inset: 0;
   overflow: hidden;
 }
 
@@ -125,9 +125,14 @@ input:focus-visible {
 .home-page {
   position: relative;
   height: 100%;
-  padding: 30px 20px 0;
-  overflow: hidden;
+  padding: 24px 20px 118px;
+  overflow-y: auto;
+  scrollbar-width: none;
   background: linear-gradient(180deg, #e9eef7 0, #f3f4f6 209px);
+}
+
+.home-page::-webkit-scrollbar {
+  display: none;
 }
 
 .home-header {
